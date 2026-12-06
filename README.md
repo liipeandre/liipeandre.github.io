@@ -22,6 +22,13 @@ Repositório do meu site pessoal, configurado para hospedagem direta no [GitHub 
 
 ## 📂 Estrutura do Projeto
 
-* `index.html`: Estrutura principal da página contendo a bio e os contêineres dinâmicos.
-* `style.css`: Regras visuais, responsividade e paletas de cores (claro/escuro).
-* `script.js`: Motor do site, responsável pela busca de repositórios, renderização dos cards na tela e controle do tema.
+* `index.html`: Estrutura principal da página contendo a bio, aplicativos e os contêineres dinâmicos do GitHub.
+* `style.css`: Regras visuais, responsividade e paletas de cores (claro/escuro) compartilhadas entre todas as páginas.
+* `script.js`: Motor do site, responsável pela busca de repositórios, paginação e controle do tema claro/escuro em todas as páginas.
+* `apps/index.html`: Hub central com os aplicativos publicados e links para suas políticas de privacidade.
+* `apps/rachafacil/privacy/index.html`: Política de Privacidade e Segurança do **RachaFácil** (`https://liipeandre.github.io/apps/rachafacil/privacy/`).
+
+### Como adicionar a política de um novo app
+1. Duplique `apps/rachafacil/` para `apps/<nome-do-app>/`.
+2. Atualize os dados e permissões em `apps/<nome-do-app>/privacy/index.html`.
+3. Adicione o card do novo app em `apps/index.html` (e opcionalmente na seção `#aplicativos` de `index.html`).

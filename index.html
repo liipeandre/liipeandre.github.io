@@ -12,12 +12,19 @@
         <h1>André Felipe Pereira dos Santos</h1>
         
         <nav class="social-links">
-            <a href="https://linkedin.com/in/liipeandre" target="_blank" title="LinkedIn">
+            <a href="https://linkedin.com/in/liipeandre" target="_blank" rel="noopener noreferrer" title="LinkedIn">
                 <i class="fa-brands fa-linkedin-in"></i>
             </a>
-            <a href="https://github.com/liipeandre" target="_blank" title="GitHub">
+            <a href="https://github.com/liipeandre" target="_blank" rel="noopener noreferrer" title="GitHub">
                 <i class="fa-brands fa-github"></i>
             </a>
+        </nav>
+
+        <nav class="header-nav" aria-label="Navegação principal">
+            <a href="#sobre"><i class="fa-solid fa-user"></i> Sobre</a>
+            <a href="#aplicativos"><i class="fa-solid fa-mobile-screen-button"></i> Apps</a>
+            <a href="#projetos"><i class="fa-solid fa-code"></i> Projetos</a>
+            <a href="apps/index.html"><i class="fa-solid fa-shield-halved"></i> Privacidade</a>
         </nav>
     </header>
 
@@ -28,6 +35,29 @@
             <p>Trabalho como Técnico de TI na Prefeitura de Pinhais, atualmente focado na implantação de sistemas e automações. 💻⚙️</p>
 			<p>Este site é o meu espaço pessoal, onde concentro meus laboratórios e experimentações envolvendo programação em Python e outras tecnologias. 🐍🚀</p>
 			<p>Sinta-se à vontade para explorar meus repositórios abaixo 👇😊</p>
+        </section>
+
+        <section id="aplicativos">
+            <h2>Aplicativos Android</h2>
+
+            <div class="grid-projetos">
+                <article class="projeto-card">
+                    <h3><i class="fa-solid fa-receipt" style="color: var(--link-color); margin-right: 8px;"></i>RachaFácil</h3>
+                    <p>Divisor de despesas, vendas e rateios 100% offline com QR Code Pix, cobrança no WhatsApp, relatórios em PDF e backup criptografado.</p>
+                    <div class="repo-meta">
+                        <span class="tag">Android</span>
+                        <span class="tag">Offline</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="apps/rachafacil/privacy/index.html" class="btn">
+                            <i class="fa-solid fa-shield-halved"></i> Privacidade
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.liipeandre.rachafacil" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fa-brands fa-google-play"></i> Google Play
+                        </a>
+                    </div>
+                </article>
+            </div>
         </section>
 
 		<section id="projetos">
@@ -47,6 +77,9 @@
 
     <footer>
         <button id="theme-toggle"><i class="fa-solid fa-moon"></i> Alternar Tema</button>
+        <p class="footer-links">
+            <a href="apps/index.html">Aplicativos &amp; Políticas de Privacidade</a>
+        </p>
     </footer>
 
     <script src="script.js"></script>

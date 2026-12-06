@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicativos &amp; Privacidade | André Felipe Pereira dos Santos</title>
+    <meta name="description" content="Lista de aplicativos publicados por André Felipe Pereira dos Santos e suas respectivas políticas de privacidade.">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>André Felipe Pereira dos Santos</h1>
+        <p class="header-subtitle">Aplicativos &amp; Políticas de Privacidade</p>
+
+        <nav class="social-links">
+            <a href="https://linkedin.com/in/liipeandre" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/liipeandre" target="_blank" rel="noopener noreferrer" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </nav>
+
+        <nav class="header-nav" aria-label="Navegação do site">
+            <a href="../index.html"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="../index.html#projetos"><i class="fa-solid fa-code"></i> Projetos GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <nav class="breadcrumb" aria-label="Caminho">
+            <a href="../index.html">Início</a>
+            <span>/</span>
+            <span>Aplicativos</span>
+        </nav>
+
+        <section id="aplicativos">
+            <h2><i class="fa-solid fa-mobile-screen-button"></i> Aplicativos Android</h2>
+            <p>Abaixo estão os aplicativos publicados e o link direto para a política de privacidade e segurança de cada um.</p>
+
+            <div class="grid-projetos">
+                <article class="projeto-card">
+                    <h3><i class="fa-solid fa-receipt" style="color: var(--link-color); margin-right: 8px;"></i>RachaFácil</h3>
+                    <p>Divisor de despesas, vendas e rateios 100% offline com geração local de QR Code Pix, cobrança no WhatsApp, relatórios em PDF e backup criptografado (.ZIP).</p>
+                    <div class="repo-meta">
+                        <span class="tag">Android</span>
+                        <span class="tag">100% Offline</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="rachafacil/privacy/index.html" class="btn">
+                            <i class="fa-solid fa-shield-halved"></i> Privacidade
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.liipeandre.rachafacil" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fa-brands fa-google-play"></i> Google Play
+                        </a>
+                    </div>
+                </article>
+
+                <!--
+                Para adicionar um novo aplicativo:
+                1. Duplique a pasta apps/rachafacil/ para apps/<nome-do-app>/
+                2. Ajuste o conteúdo de apps/<nome-do-app>/privacy/index.html
+                3. Duplique o bloco <article class="projeto-card"> acima apontando para o novo app
+                -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <button id="theme-toggle"><i class="fa-solid fa-moon"></i> Alternar Tema</button>
+        <p class="footer-links">
+            <a href="../index.html">Voltar para o portfólio</a>
+        </p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

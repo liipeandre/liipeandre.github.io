@@ -15,54 +15,64 @@ let currentPage = 1;
 const reposPerPage = 6;
 
 document.addEventListener('DOMContentLoaded', () => {
-// === LÓGICA DO TEMA (CLARO/ESCURO) ===
+    // === LÓGICA DO TEMA (CLARO/ESCURO) ===
     const themeToggleBtn = document.getElementById('theme-toggle');
-    const icon = themeToggleBtn.querySelector('i');
-    
-    // Puxa o tema salvo no navegador. Se não existir, define 'dark' como padrão
     const currentTheme = localStorage.getItem('theme') || 'dark';
 
-    // Aplica o estado inicial correto
     if (currentTheme === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');
-        icon.classList.replace('fa-moon', 'fa-sun'); // Mostra o sol para alternar para o claro
     } else {
         document.documentElement.removeAttribute('data-theme');
-        icon.classList.replace('fa-sun', 'fa-moon'); // Mostra a lua
     }
 
-    // Ação do botão
-    themeToggleBtn.addEventListener('click', () => {
-        let theme = document.documentElement.getAttribute('data-theme');
-        
-        if (theme === 'dark') {
-            document.documentElement.removeAttribute('data-theme');
-            localStorage.setItem('theme', 'light');
-            icon.classList.replace('fa-sun', 'fa-moon');
-        } else {
-            document.documentElement.setAttribute('data-theme', 'dark');
-            localStorage.setItem('theme', 'dark');
-            icon.classList.replace('fa-moon', 'fa-sun');
+    if (themeToggleBtn) {
+        const icon = themeToggleBtn.querySelector('i');
+        if (icon) {
+            if (currentTheme === 'dark') {
+                icon.classList.replace('fa-moon', 'fa-sun'); // Mostra o sol para alternar para o claro
+            } else {
+                icon.classList.replace('fa-sun', 'fa-moon'); // Mostra a lua
+            }
         }
-    });
 
-    // === LÓGICA DOS BOTÕES DE PAGINAÇÃO ===
-    document.getElementById('btn-prev').addEventListener('click', () => {
-        if (currentPage > 1) {
-            currentPage--;
-            renderRepos();
-        }
-    });
+        themeToggleBtn.addEventListener('click', () => {
+            const theme = document.documentElement.getAttribute('data-theme');
 
-    document.getElementById('btn-next').addEventListener('click', () => {
-        const totalPages = Math.ceil(allRepos.length / reposPerPage);
-        if (currentPage < totalPages) {
-            currentPage++;
-            renderRepos();
-        }
-    });
+            if (theme === 'dark') {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+                if (icon) icon.classList.replace('fa-sun', 'fa-moon');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+                if (icon) icon.classList.replace('fa-moon', 'fa-sun');
+            }
+        });
+    }
 
-    fetchGitHubProjects();
+    // === LÓGICA DOS BOTÕES DE PAGINAÇÃO E REPOSITÓRIOS (apenas na Home) ===
+    const repoContainer = document.getElementById('github-repos');
+    const btnPrev = document.getElementById('btn-prev');
+    const btnNext = document.getElementById('btn-next');
+
+    if (btnPrev && btnNext && repoContainer) {
+        btnPrev.addEventListener('click', () => {
+            if (currentPage > 1) {
+                currentPage--;
+                renderRepos();
+            }
+        });
+
+        btnNext.addEventListener('click', () => {
+            const totalPages = Math.ceil(allRepos.length / reposPerPage);
+            if (currentPage < totalPages) {
+                currentPage++;
+                renderRepos();
+            }
+        });
+
+        fetchGitHubProjects();
+    }
 });
 
 // === BUSCA OS DADOS DA API ===

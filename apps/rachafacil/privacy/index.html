@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade — RachaFácil | André Felipe</title>
+    <meta name="description" content="Política de Privacidade e Segurança do aplicativo Android RachaFácil (com.liipeandre.rachafacil).">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>André Felipe Pereira dos Santos</h1>
+        <p class="header-subtitle">Política de Privacidade &amp; Segurança — RachaFácil</p>
+
+        <nav class="social-links">
+            <a href="https://linkedin.com/in/liipeandre" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/liipeandre" target="_blank" rel="noopener noreferrer" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </nav>
+
+        <nav class="header-nav" aria-label="Navegação do site">
+            <a href="../../../index.html"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="../../index.html"><i class="fa-solid fa-mobile-screen-button"></i> Aplicativos</a>
+        </nav>
+    </header>
+
+    <main>
+        <nav class="breadcrumb" aria-label="Caminho">
+            <a href="../../../index.html">Início</a>
+            <span>/</span>
+            <a href="../../index.html">Aplicativos</a>
+            <span>/</span>
+            <span>RachaFácil — Privacidade</span>
+        </nav>
+
+        <article class="legal-card">
+            <div class="legal-meta">
+                <span class="tag"><i class="fa-solid fa-receipt"></i> RachaFácil</span>
+                <span class="tag"><i class="fa-solid fa-lock"></i> 100% Offline</span>
+                <span>Pacote: <code>com.liipeandre.rachafacil</code></span>
+                <span>Desenvolvedor: <strong>André Felipe Pereira dos Santos</strong></span>
+                <span>Atualizado em: <strong>06/12/2026</strong></span>
+            </div>
+
+            <div class="legal-highlight">
+                <strong>Resumo rápido:</strong> o <strong>RachaFácil</strong> funciona 100% offline, não exige conta,
+                não possui permissão de acesso à internet e <strong>não coleta, vende ou transmite</strong> seus dados
+                pessoais para nenhum servidor.
+            </div>
+
+            <p>
+                Esta Política de Privacidade descreve como o aplicativo <strong>RachaFácil</strong>
+                (<code>com.liipeandre.rachafacil</code>), desenvolvido por
+                <strong>André Felipe Pereira dos Santos</strong>, trata as informações inseridas pelo usuário,
+                em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e com as
+                políticas da Google Play.
+            </p>
+
+            <h2><i class="fa-solid fa-database"></i> 1. Coleta e Transmissão de Dados</h2>
+            <p>
+                <strong>O RachaFácil não coleta, não armazena em servidores próprios, não vende e não compartilha
+                automaticamente nenhum dado pessoal ou sensível com terceiros.</strong> Todo o processamento —
+                incluindo cálculos de rateio, geração de QR Code Pix (EMV/BR Code), relatórios PDF e backups —
+                ocorre exclusivamente no seu dispositivo.
+            </p>
+
+            <h2><i class="fa-solid fa-mobile-screen"></i> 2. Dados Armazenados Localmente</h2>
+            <p>As informações cadastradas por você permanecem apenas no armazenamento interno privado do aparelho:</p>
+            <ul>
+                <li>Nomes de grupos/caixas, descrições e catálogo de itens;</li>
+                <li>Nomes e telefones/WhatsApp opcionais das pessoas/clientes cadastrados;</li>
+                <li>Chave Pix de recebimento, nome e cidade do recebedor (utilizados somente para gerar o QR Code e o texto de cobrança Pix localmente);</li>
+                <li>Lançamentos, rateios, confirmações de pagamento e comprovantes (imagens ou PDFs) anexados por você.</li>
+            </ul>
+
+            <h2><i class="fa-solid fa-shield-halved"></i> 3. Segurança e Criptografia</h2>
+            <ul>
+                <li><strong>Criptografia em repouso:</strong> grupos, participantes, chaves Pix, lançamentos e catálogo são armazenados localmente com criptografia autenticada <strong>AES-256-GCM</strong> protegida pelo <strong>Android Keystore</strong> (com comportamento <em>fail-closed</em>, sem gravação silenciosa em texto claro).</li>
+                <li><strong>Sem backup automático indevido:</strong> o backup em nuvem automático do sistema Android (<code>allowBackup</code>) está desativado para evitar cópias não autorizadas.</li>
+                <li><strong>Comprovantes protegidos:</strong> arquivos anexados ficam isolados no diretório privado do aplicativo, com validação de tipo/assinatura binária (JPG, PNG, WEBP e PDF) e remoção automática de metadados EXIF/GPS nas imagens restauradas.</li>
+                <li><strong>Backup portátil opcional com senha:</strong> ao exportar um pacote completo (<code>.ZIP</code>), você pode protegê-lo com senha forte usando <strong>PBKDF2-HMAC-SHA256 + AES-256-GCM</strong>.</li>
+            </ul>
+
+            <h2><i class="fa-solid fa-camera"></i> 4. Câmera, Galeria e Arquivos</h2>
+            <p>
+                O aplicativo utiliza os seletores nativos e o app de câmera do Android <strong>somente quando você
+                aciona manualmente</strong> a opção de anexar um comprovante ou selecionar um arquivo de backup
+                (<code>.ZIP</code>) para restauração. Nenhuma foto ou arquivo é acessado em segundo plano.
+            </p>
+
+            <h2><i class="fa-solid fa-share-nodes"></i> 5. Compartilhamento Iniciado pelo Usuário</h2>
+            <p>Seus dados só saem do aplicativo quando você toca explicitamente em uma ação de compartilhamento:</p>
+            <ul>
+                <li>Enviar resumos de cobrança, imagens ou código Pix Copia e Cola via <strong>WhatsApp</strong> ou outro aplicativo escolhido;</li>
+                <li>Compartilhar relatórios gerados em <strong>PDF</strong>;</li>
+                <li>Salvar um backup completo (<code>.ZIP</code>) ou comprovante no <strong>Google Drive</strong> ou outro serviço escolhido por você.</li>
+            </ul>
+            <p>
+                Após o envio, o tratamento dessas mensagens ou arquivos nos aplicativos de terceiros segue as
+                políticas de privacidade dos respectivos serviços.
+            </p>
+
+            <h2><i class="fa-solid fa-trash-can"></i> 6. Retenção e Exclusão dos Dados</h2>
+            <p>
+                Como todos os registros ficam exclusivamente no seu dispositivo, você tem controle total para editar
+                ou excluir grupos, pessoas, lançamentos e comprovantes diretamente no app, limpar os dados do
+                aplicativo nas configurações do Android ou desinstalar o RachaFácil para apagar permanentemente
+                todas as informações locais.
+            </p>
+
+            <h2><i class="fa-solid fa-child-reaching"></i> 7. Crianças e Adolescentes</h2>
+            <p>
+                O RachaFácil é uma ferramenta de organização financeira e rateio de despesas, não sendo direcionado
+                a menores de 13 anos.
+            </p>
+
+            <h2><i class="fa-solid fa-rotate"></i> 8. Alterações nesta Política</h2>
+            <p>
+                Caso versões futuras introduzam recursos com acesso à internet ou publicidade (como Google AdMob),
+                esta Política de Privacidade e a seção <em>Segurança dos Dados</em> na Google Play serão atualizadas
+                previamente, com os avisos e consentimentos aplicáveis.
+            </p>
+
+            <h2><i class="fa-solid fa-envelope"></i> 9. Contato</h2>
+            <p>
+                Em caso de dúvidas sobre privacidade, segurança ou sobre o aplicativo RachaFácil, entre em contato
+                com <strong>André Felipe Pereira dos Santos</strong>:
+            </p>
+            <ul>
+                <li>E-mail de suporte: <a href="mailto:contato.liipeandre@gmail.com">contato.liipeandre@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/liipeandre" target="_blank" rel="noopener noreferrer">github.com/liipeandre</a></li>
+                <li>LinkedIn: <a href="https://linkedin.com/in/liipeandre" target="_blank" rel="noopener noreferrer">linkedin.com/in/liipeandre</a></li>
+            </ul>
+        </article>
+    </main>
+
+    <footer>
+        <button id="theme-toggle"><i class="fa-solid fa-moon"></i> Alternar Tema</button>
+        <p class="footer-links">
+            <a href="../../index.html">Ver todos os aplicativos</a> &bull;
+            <a href="../../../index.html">Voltar para o portfólio</a>
+        </p>
+    </footer>
+
+    <script src="../../../script.js"></script>
+</body>
+</html>
