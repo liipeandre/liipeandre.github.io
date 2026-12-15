@@ -40,47 +40,73 @@
         <article class="legal-card">
             <div class="legal-meta">
                 <span class="tag"><i class="fa-solid fa-receipt"></i> RachaFácil</span>
-                <span class="tag"><i class="fa-solid fa-lock"></i> 100% Offline</span>
+                <span class="tag"><i class="fa-solid fa-lock"></i> Dados Financeiros Locais</span>
                 <span>Pacote: <code>com.liipeandre.rachafacil</code></span>
                 <span>Desenvolvedor: <strong>André Felipe Pereira dos Santos</strong></span>
-                <span>Atualizado em: <strong>06/12/2026</strong></span>
+                <span>Atualizado em: <strong>07/12/2026</strong></span>
             </div>
 
             <div class="legal-highlight">
-                <strong>Resumo rápido:</strong> o <strong>RachaFácil</strong> funciona 100% offline, não exige conta,
-                não possui permissão de acesso à internet e <strong>não coleta, vende ou transmite</strong> seus dados
-                pessoais para nenhum servidor.
+                <strong>Resumo rápido:</strong> seus dados financeiros (grupos, pessoas, chaves Pix, lançamentos e
+                comprovantes) ficam <strong>100% no seu aparelho</strong> com criptografia AES-256-GCM e nunca são
+                enviados para servidores nossos. Para manter o app gratuito, exibimos anúncios via
+                <strong>Google AdMob</strong> quando há conexão com a internet.
             </div>
 
             <p>
                 Esta Política de Privacidade descreve como o aplicativo <strong>RachaFácil</strong>
                 (<code>com.liipeandre.rachafacil</code>), desenvolvido por
-                <strong>André Felipe Pereira dos Santos</strong>, trata as informações inseridas pelo usuário,
+                <strong>André Felipe Pereira dos Santos</strong>, trata as informações do usuário,
                 em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e com as
-                políticas da Google Play.
+                políticas da Google Play e do Google AdMob.
             </p>
 
-            <h2><i class="fa-solid fa-database"></i> 1. Coleta e Transmissão de Dados</h2>
+            <h2><i class="fa-solid fa-database"></i> 1. Dados Financeiros (Armazenamento 100% Local)</h2>
             <p>
-                <strong>O RachaFácil não coleta, não armazena em servidores próprios, não vende e não compartilha
-                automaticamente nenhum dado pessoal ou sensível com terceiros.</strong> Todo o processamento —
-                incluindo cálculos de rateio, geração de QR Code Pix (EMV/BR Code), relatórios PDF e backups —
-                ocorre exclusivamente no seu dispositivo.
+                <strong>Não exigimos cadastro/conta e não coletamos, acessamos ou enviamos seus dados financeiros
+                para nenhum servidor próprio.</strong> As informações abaixo permanecem exclusivamente no
+                armazenamento interno privado do seu dispositivo:
             </p>
-
-            <h2><i class="fa-solid fa-mobile-screen"></i> 2. Dados Armazenados Localmente</h2>
-            <p>As informações cadastradas por você permanecem apenas no armazenamento interno privado do aparelho:</p>
             <ul>
                 <li>Nomes de grupos/caixas, descrições e catálogo de itens;</li>
                 <li>Nomes e telefones/WhatsApp opcionais das pessoas/clientes cadastrados;</li>
-                <li>Chave Pix de recebimento, nome e cidade do recebedor (utilizados somente para gerar o QR Code e o texto de cobrança Pix localmente);</li>
+                <li>Chave Pix de recebimento, nome e cidade do recebedor (utilizados somente para gerar o QR Code e o texto Pix Copia e Cola localmente);</li>
                 <li>Lançamentos, rateios, confirmações de pagamento e comprovantes (imagens ou PDFs) anexados por você.</li>
             </ul>
+
+            <h2><i class="fa-solid fa-rectangle-ad"></i> 2. Publicidade e Dados Coletados pelo Google AdMob</h2>
+            <p>
+                Para oferecer o aplicativo gratuitamente, o RachaFácil integra o <strong>Google Mobile Ads SDK
+                (Google AdMob)</strong> para exibição de banners, anúncios intersticiais e anúncios premiados
+                quando o dispositivo estiver conectado à internet.
+            </p>
+            <p>
+                O desenvolvedor não recebe nem armazena dados pessoais de publicidade, mas o SDK do Google AdMob
+                pode coletar e processar automaticamente determinadas informações técnicas para veiculação,
+                personalização (quando consentida), prevenção de fraudes e medição de anúncios, incluindo:
+            </p>
+            <ul>
+                <li><strong>Identificadores do dispositivo e de publicidade</strong> (como o Advertising ID do Android);</li>
+                <li><strong>Endereço IP e localização aproximada</strong> (derivada do IP, sem uso de GPS);</li>
+                <li><strong>Informações técnicas do aparelho e diagnósticos</strong> (modelo, versão do Android, interações com anúncios e relatórios de desempenho/falha do SDK).</li>
+            </ul>
+            <p>
+                Para detalhes sobre como o Google trata esses dados e como gerenciar preferências de anúncios, consulte:
+            </p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a></li>
+                <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Como o Google utiliza informações de apps parceiros</a></li>
+            </ul>
+            <p>
+                Você pode redefinir ou desativar a personalização de anúncios a qualquer momento nas configurações do
+                Android (<strong>Configurações &rarr; Google &rarr; Anúncios</strong>) e, quando exigido pela legislação
+                local, também pela opção <em>Preferências de Privacidade de Anúncios</em> em <strong>Privacidade &amp; Sobre</strong> dentro do app.
+            </p>
 
             <h2><i class="fa-solid fa-shield-halved"></i> 3. Segurança e Criptografia</h2>
             <ul>
                 <li><strong>Criptografia em repouso:</strong> grupos, participantes, chaves Pix, lançamentos e catálogo são armazenados localmente com criptografia autenticada <strong>AES-256-GCM</strong> protegida pelo <strong>Android Keystore</strong> (com comportamento <em>fail-closed</em>, sem gravação silenciosa em texto claro).</li>
-                <li><strong>Sem backup automático indevido:</strong> o backup em nuvem automático do sistema Android (<code>allowBackup</code>) está desativado para evitar cópias não autorizadas.</li>
+                <li><strong>Tráfego seguro:</strong> o aplicativo bloqueia conexões HTTP em texto claro (<code>usesCleartextTraffic="false"</code>) e desativa o backup automático em nuvem do sistema (<code>allowBackup="false"</code>).</li>
                 <li><strong>Comprovantes protegidos:</strong> arquivos anexados ficam isolados no diretório privado do aplicativo, com validação de tipo/assinatura binária (JPG, PNG, WEBP e PDF) e remoção automática de metadados EXIF/GPS nas imagens restauradas.</li>
                 <li><strong>Backup portátil opcional com senha:</strong> ao exportar um pacote completo (<code>.ZIP</code>), você pode protegê-lo com senha forte usando <strong>PBKDF2-HMAC-SHA256 + AES-256-GCM</strong>.</li>
             </ul>
@@ -93,7 +119,7 @@
             </p>
 
             <h2><i class="fa-solid fa-share-nodes"></i> 5. Compartilhamento Iniciado pelo Usuário</h2>
-            <p>Seus dados só saem do aplicativo quando você toca explicitamente em uma ação de compartilhamento:</p>
+            <p>Seus dados financeiros só saem do aplicativo quando você toca explicitamente em uma ação de compartilhamento:</p>
             <ul>
                 <li>Enviar resumos de cobrança, imagens ou código Pix Copia e Cola via <strong>WhatsApp</strong> ou outro aplicativo escolhido;</li>
                 <li>Compartilhar relatórios gerados em <strong>PDF</strong>;</li>
@@ -106,10 +132,10 @@
 
             <h2><i class="fa-solid fa-trash-can"></i> 6. Retenção e Exclusão dos Dados</h2>
             <p>
-                Como todos os registros ficam exclusivamente no seu dispositivo, você tem controle total para editar
-                ou excluir grupos, pessoas, lançamentos e comprovantes diretamente no app, limpar os dados do
-                aplicativo nas configurações do Android ou desinstalar o RachaFácil para apagar permanentemente
-                todas as informações locais.
+                Como todos os seus registros financeiros ficam exclusivamente no aparelho, você tem controle total
+                para editar ou excluir grupos, pessoas, lançamentos e comprovantes diretamente no app, limpar o
+                armazenamento do aplicativo nas configurações do Android ou desinstalar o RachaFácil para apagar
+                permanentemente os dados locais.
             </p>
 
             <h2><i class="fa-solid fa-child-reaching"></i> 7. Crianças e Adolescentes</h2>
@@ -120,15 +146,14 @@
 
             <h2><i class="fa-solid fa-rotate"></i> 8. Alterações nesta Política</h2>
             <p>
-                Caso versões futuras introduzam recursos com acesso à internet ou publicidade (como Google AdMob),
-                esta Política de Privacidade e a seção <em>Segurança dos Dados</em> na Google Play serão atualizadas
-                previamente, com os avisos e consentimentos aplicáveis.
+                Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo
+                ou exigências legais. A data da versão vigente estará sempre indicada no topo desta página.
             </p>
 
             <h2><i class="fa-solid fa-envelope"></i> 9. Contato</h2>
             <p>
-                Em caso de dúvidas sobre privacidade, segurança ou sobre o aplicativo RachaFácil, entre em contato
-                com <strong>André Felipe Pereira dos Santos</strong>:
+                Em caso de dúvidas sobre privacidade, segurança, direitos previstos na LGPD ou sobre o aplicativo
+                RachaFácil, entre em contato com <strong>André Felipe Pereira dos Santos</strong>:
             </p>
             <ul>
                 <li>E-mail de suporte: <a href="mailto:contato.liipeandre@gmail.com">contato.liipeandre@gmail.com</a></li>
@@ -141,6 +166,7 @@
     <footer>
         <button id="theme-toggle"><i class="fa-solid fa-moon"></i> Alternar Tema</button>
         <p class="footer-links">
+            <a href="../terms/index.html">Termos de Serviço</a> &bull;
             <a href="../../index.html">Ver todos os aplicativos</a> &bull;
             <a href="../../../index.html">Voltar para o portfólio</a>
         </p>
